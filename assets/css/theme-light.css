@@ -1,0 +1,41 @@
+@charset "UTF-8";
+/* =========================================================================
+   theme-light.css — светлая: белый фон, глубокий зелёно-бирюзовый акцент,
+   геометрический гротеск Tenor Sans в заголовках, аккуратные радиусы.
+   ========================================================================= */
+
+:root {
+  color-scheme: light;
+
+  --bg: #ffffff;
+  --bg-alt: #f2f5f5;
+  --surface: #ffffff;
+  --surface-2: #f6f8f8;
+
+  --ink: #14191c;
+  --ink-soft: #3f4a4e;
+  --muted: #5b676b;
+
+  --line: rgba(20, 25, 28, 0.12);
+  --line-strong: rgba(20, 25, 28, 0.28);
+
+  --accent: #1f6a5f;
+  --accent-hover: #185349;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(31, 106, 95, 0.08);
+
+  --danger: #a0281c;
+  --focus: #1f6a5f;
+
+  --radius: 12px;
+  --radius-sm: 6px;
+  --radius-pill: 999px;
+
+  --font-display: "Tenor Sans", "Georgia", system-ui, sans-serif;
+  --font-text: "Onest", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --display-weight: 400;
+  --display-ls: 0.012em;
+  --display-lh: 1.02;
+
+  --shadow: 0 10px 26px rgba(20, 30, 32, 0.07);
+}

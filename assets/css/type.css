@@ -1,0 +1,12 @@
+@charset "UTF-8";
+/* type.css — архетип шрифта «boutique» (Cormorant + Golos Text).
+   Генерируется build.py из theme.fonts. Меняются только переменные. */
+:root {
+  --font-display: "Cormorant", "Georgia", "Times New Roman", serif;
+  --font-text: "Golos Text", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --display-weight: 400;
+  --display-ls: 0.006em;
+  --display-lh: 0.96;
+  --display-italic: italic;
+  --display-boost: 1.14;
+}

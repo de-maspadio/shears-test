@@ -1,0 +1,10 @@
+@charset "UTF-8";
+/* brand.css — акцент конкретного клиента. Генерируется build.py из brand.accent.
+   Лежит поверх theme-*.css и не меняет ни разметку, ни остальную палитру. */
+:root {
+  --accent: #2b5c63;
+  --accent-hover: #254f55;
+  --accent-ink: #ffffff;
+  --accent-soft: rgba(43, 92, 99, 0.1);
+  --focus: #2b5c63;
+}

@@ -1,0 +1,43 @@
+﻿@charset "UTF-8";
+/* =========================================================================
+   theme-warm.css — «beauty»: тёплый кремовый фон, розово-винный акцент,
+   антиква Literata в заголовках, крупные мягкие радиусы.
+   Меняются только переменные и подключение шрифтов: разметка не зависит
+   от темы.
+   ========================================================================= */
+
+:root {
+  color-scheme: light;
+
+  --bg: #f9f2e8;
+  --bg-alt: #f1e5d4;
+  --surface: #fffaf3;
+  --surface-2: #f4e9da;
+
+  --ink: #241a14;
+  --ink-soft: #4f3f34;
+  --muted: #6d5a4c;
+
+  --line: rgba(36, 26, 20, 0.14);
+  --line-strong: rgba(36, 26, 20, 0.32);
+
+  --accent: #9c4a52;
+  --accent-hover: #823b43;
+  --accent-ink: #fffaf5;
+  --accent-soft: rgba(156, 74, 82, 0.09);
+
+  --danger: #9a2b1f;
+  --focus: #9c4a52;
+
+  --radius: 22px;
+  --radius-sm: 12px;
+  --radius-pill: 999px;
+
+  --font-display: "Literata", "Georgia", "Times New Roman", serif;
+  --font-text: "Onest", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --display-weight: 400;
+  --display-ls: -0.02em;
+  --display-lh: 0.98;
+
+  --shadow: 0 14px 34px rgba(74, 48, 34, 0.1);
+}

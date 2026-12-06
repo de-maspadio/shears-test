@@ -1,0 +1,63 @@
+@charset "UTF-8";
+/* =========================================================================
+   theme-dark.css — тёмный премиум: графитовый фон, золотой акцент,
+   тонкая антиква Cormorant в заголовках, почти нулевые радиусы.
+   ========================================================================= */
+
+:root {
+  color-scheme: dark;
+
+  --bg: #0f1113;
+  --bg-alt: #15181b;
+  --surface: #14181b;
+  --surface-2: #1b2024;
+
+  --ink: #f3ede5;
+  --ink-soft: #cec5b8;
+  --muted: #a29889;
+
+  --line: rgba(243, 237, 229, 0.14);
+  --line-strong: rgba(243, 237, 229, 0.3);
+
+  --accent: #c8a86b;
+  --accent-hover: #d9bc82;
+  --accent-ink: #14100a;
+  --accent-soft: rgba(200, 168, 107, 0.1);
+
+  --danger: #ff9a86;
+  --focus: #c8a86b;
+
+  --radius: 4px;
+  --radius-sm: 2px;
+  --radius-pill: 999px;
+
+  --font-display: "Cormorant", "Georgia", "Times New Roman", serif;
+  --font-text: "Golos Text", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+  --display-weight: 400;
+  --display-ls: 0.014em;
+  --display-lh: 1;
+
+  --shadow: 0 20px 44px rgba(0, 0, 0, 0.55);
+}
+
+/* На тёмном фоне призрачные рамки читаются слабее — чуть усилим контур карточек. */
+.service-card,
+.master,
+.review,
+.form {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 40%);
+}
+
+.gallery__item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgba(243, 237, 229, 0.1);
+  pointer-events: none;
+}
+
+.hero--full .btn--ghost:hover {
+  background: #f3ede5;
+  border-color: #f3ede5;
+  color: #14100a;
+}

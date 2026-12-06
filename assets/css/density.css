@@ -1,0 +1,8 @@
+@charset "UTF-8";
+/* density.css — плотность «airy». Генерируется build.py из theme.density. */
+:root {
+  --section: clamp(96px, 12vw, 200px);
+  --gutter: clamp(24px, 5.6vw, 80px);
+  --card-pad: clamp(30px, 3.6vw, 44px);
+  --gap: 24px;
+}
