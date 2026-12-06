@@ -47,6 +47,7 @@
 
 /* постер — только запасной кадр: нет WebGL, ошибка, reduced-motion */
 .hero-scissors.is-fallback .hero-scissors__poster { opacity: 1; }
+.hero-scissors.is-live .hero-scissors__poster { opacity: 0; }
 .hero-scissors.is-fallback .hero-scissors__canvas { display: none; }
 
 .hero-scissors__content {
